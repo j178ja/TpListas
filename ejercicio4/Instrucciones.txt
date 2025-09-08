@@ -1,0 +1,5 @@
+Ejercicio a realizar:
+
+4) Dada una lista con valores repetidos:
+• Crear una nueva lista sin elementos repetidos.
+• Mostrar el resultado.

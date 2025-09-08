@@ -1,0 +1,5 @@
+Ejercicio a realizar:
+
+8) Crear una matriz con las notas de 5 estudiantes en 3 materias.
+• Mostrar el promedio de cada estudiante.
+• Mostrar el promedio de cada materia.

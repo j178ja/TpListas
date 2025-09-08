@@ -1,0 +1,4 @@
+Ejercicio a realizar:
+
+6) Dada una lista con 7 números, rotar todos los elementos una posición hacia la derecha (el
+último pasa a ser el primero).
